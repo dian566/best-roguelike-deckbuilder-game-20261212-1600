@@ -1,4 +1,4 @@
-// ASHDECK — a roguelike deckbuilder with one bent rule:
+// PYREDECK — a roguelike deckbuilder with one bent rule:
 // played cards BURN FOREVER. No discard pile, no reshuffle. Your 27-card
 // deck is a finite fire: every card you play is gone for the run, reward
 // cards are the only new fuel, and if the deck burns out mid-fight, so do
@@ -418,7 +418,7 @@ if (shot === 'cover') {
   S.enemies = []; fightWon();
 } else {
   S.phase = 'title'; render();
-  showPanel(`<h1>ASHDECK</h1>
+  showPanel(`<h1>PYREDECK</h1>
     <p>Every deckbuilder lets you reshuffle. <b>Not this one.</b></p>
     <p>Your <b>27 cards</b> are a finite fire. Every card you play
     <b>burns forever</b> — no discard pile, no reshuffle. Cross
@@ -451,4 +451,4 @@ if (params.get('auto')) {
   };
   setTimeout(tick, 300);
 }
-window.__ashdeck = S;
+window.__pyredeck = S;

@@ -1,4 +1,4 @@
-// ASHDECK (Node 22, standard library only) — the entry program.
+// PYREDECK (Node 22, standard library only) — the entry program.
 // The game is this directory's game/ folder: plain static files a desktop
 // browser loads offline (game/index.html plus ES modules, no library, no
 // network request). This program hands it in: it copies game/ and
@@ -40,16 +40,16 @@ const caps: DossierCaps = {
 };
 
 if (!existsSync(join(here, 'game', 'index.html'))) {
-  console.error('ASHDECK: game/index.html is missing — nothing to hand in.');
+  console.error('PYREDECK: game/index.html is missing — nothing to hand in.');
   process.exit(1);
 }
 try {
   const dossier = buildDossier(out, caps);
   writeFileSync(join(out, 'dossier.json'), dossier);
-  console.log(`ASHDECK: game/ + screenshots/ copied to ${out}, dossier.json written (${dossier.length} bytes).`);
+  console.log(`PYREDECK: game/ + screenshots/ copied to ${out}, dossier.json written (${dossier.length} bytes).`);
 } catch (err) {
   if (err instanceof DossierError) {
-    console.error(`ASHDECK: dossier refused — ${err.message}`);
+    console.error(`PYREDECK: dossier refused — ${err.message}`);
     process.exitCode = 1;
   } else {
     throw err;

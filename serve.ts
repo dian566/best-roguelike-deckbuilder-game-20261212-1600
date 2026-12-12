@@ -21,4 +21,4 @@ createServer(async (req, res) => {
   } catch {
     res.writeHead(404); res.end('not found');
   }
-}).listen(8080, () => console.log('ASHDECK at http://localhost:8080'));
+}).listen(8080, () => console.log('PYREDECK at http://localhost:8080'));

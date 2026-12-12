@@ -1,4 +1,4 @@
-// ASHDECK card pool. Every card, once played, burns forever: it leaves the
+// PYREDECK card pool. Every card, once played, burns forever: it leaves the
 // run and lands in the ash pile. There is no discard pile and no reshuffle,
 // so a card's cost is not just energy — it is one card of your remaining
 // life. Reward cards are the only way the deck grows back.

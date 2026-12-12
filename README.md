@@ -1,8 +1,8 @@
-[![ASHDECK](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=badge&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![PYREDECK](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=badge&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 [![Rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/dian566/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=badge&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 [![Reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/dian566/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=badge&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
-# ASHDECK — played cards burn forever
+# PYREDECK — played cards burn forever
 
 A complete roguelike deckbuilder that plays offline in a desktop browser
 from static files. One rule bends the genre: **there is no discard pile and
